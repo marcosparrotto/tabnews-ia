@@ -13,6 +13,9 @@ O **tabnews-ia** é uma implementação do TabNews desenvolvida com o auxílio d
 - `npm run dev`: inicia o servidor de desenvolvimento.
 - `npm run build`: gera a versão de produção.
 - `npm start`: inicia o servidor de produção após o build.
+- `npm run lint`: verifica o código com ESLint.
+- `npm run format`: formata os arquivos com Prettier.
+- `npm run format:check`: verifica a formatação sem alterar os arquivos.
 
 ## Manutenção deste contexto
 

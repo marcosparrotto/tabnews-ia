@@ -12,7 +12,9 @@ export default function ConfettiCelebration() {
   useEffect(() => {
     if (finished) return;
 
-    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const motionPreference = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    );
 
     function updateViewport() {
       setViewport({ width: window.innerWidth, height: window.innerHeight });

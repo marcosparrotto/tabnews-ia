@@ -32,7 +32,9 @@ async function PublishedContentTotal() {
   const total = await getPublishedContentTotal();
 
   return total !== null ? (
-    <p><strong>{total}</strong> conteúdos publicados no TabNews</p>
+    <p>
+      <strong>{total}</strong> conteúdos publicados no TabNews
+    </p>
   ) : (
     <p>Total de conteúdos publicados temporariamente indisponível.</p>
   );
@@ -50,11 +52,15 @@ export default function Home() {
           conteúdos com valor concreto
         </p>
         <div className={styles.total}>
-          <Suspense fallback={<p>Consultando o total de conteúdos publicados…</p>}>
+          <Suspense
+            fallback={<p>Consultando o total de conteúdos publicados…</p>}
+          >
             <PublishedContentTotal />
           </Suspense>
         </div>
-        <a href="https://www.tabnews.com.br/">Visitar o site oficial do TabNews</a>
+        <a href="https://www.tabnews.com.br/">
+          Visitar o site oficial do TabNews
+        </a>
       </section>
     </main>
   );
