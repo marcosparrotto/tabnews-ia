@@ -1,23 +1,24 @@
 # tabnews-ia
 
-[Português (Brasil)](README.pt-BR.md) | English (em breve)
+[Português (Brasil)](README.pt-BR.md) | **English**
 
-Implementação do tabnews utilizando agentes de IA
+An implementation of TabNews built with the help of AI agents.
 
-## Verificações antes do commit
+## Pre-commit checks
 
-Ao instalar as dependências com `npm ci`, o script `prepare` ativa o Husky.
-O pré-commit usa o lint-staged para verificar apenas o conteúdo preparado
-para o commit. O ESLint verifica JavaScript e JSX, e o Prettier confere a
-formatação dos arquivos que reconhece.
+When you install dependencies with `npm ci`, the `prepare` script enables Husky.
+The pre-commit hook uses lint-staged to check only staged changes.
+ESLint checks JavaScript and JSX, and Prettier checks the formatting of
+supported files.
 
-Erros bloqueiam o commit. Corrija os arquivos e use `git add` novamente.
-Para testar o hook sem criar um commit, execute `git hook run pre-commit`.
+If a check fails, the commit is blocked. Fix the errors and stage your
+changes again with `git add`. To test the hook without creating a commit,
+run `git hook run pre-commit`.
 
-## Testes HTTP
+## HTTP tests
 
-Execute `npm test` para gerar o build de produção e rodar o Vitest.
-Os testes iniciam o Next.js em uma porta local disponível, verificam
-o status 200 e o título “Em construção” na home e esperam 404 para uma
-rota inexistente. O servidor é encerrado ao fim da execução, inclusive
-quando uma verificação falha.
+Run `npm test` to build the app for production and run Vitest.
+The tests start Next.js on an available local port and verify that the
+home page returns HTTP 200 and displays the heading “Em construção”.
+They also verify that a nonexistent route returns HTTP 404.
+The server shuts down after the tests finish, even if a check fails.

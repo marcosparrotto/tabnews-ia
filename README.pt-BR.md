@@ -1,6 +1,6 @@
 # tabnews-ia
 
-**Português (Brasil)** | [English (em breve)](README.md)
+**Português (Brasil)** | [English](README.md)
 
 Implementação do tabnews utilizando agentes de IA
 
