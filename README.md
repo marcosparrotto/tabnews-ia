@@ -1,5 +1,7 @@
 # tabnews-ia
 
+[Português (Brasil)](README.pt-BR.md) | English (em breve)
+
 Implementação do tabnews utilizando agentes de IA
 
 ## Verificações antes do commit
