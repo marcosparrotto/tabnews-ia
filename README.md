@@ -11,3 +11,11 @@ formatação dos arquivos que reconhece.
 
 Erros bloqueiam o commit. Corrija os arquivos e use `git add` novamente.
 Para testar o hook sem criar um commit, execute `git hook run pre-commit`.
+
+## Testes HTTP
+
+Execute `npm test` para gerar o build de produção e rodar o Vitest.
+Os testes iniciam o Next.js em uma porta local disponível, verificam
+o status 200 e o título “Em construção” na home e esperam 404 para uma
+rota inexistente. O servidor é encerrado ao fim da execução, inclusive
+quando uma verificação falha.
