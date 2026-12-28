@@ -45,7 +45,7 @@ export default function Home() {
     <main className={styles.page}>
       <ConfettiCelebration />
       <section className={styles.panel} aria-labelledby="page-title">
-        <h1 id="page-title">Em construção</h1>
+        <h1 id="page-title">Em manutenção</h1>
         <p className={styles.description}>
           Estamos neste exato momento reconstruindo o TabNews, um lugar na
           internet para quem trabalha com tecnologia e precisa consumir
